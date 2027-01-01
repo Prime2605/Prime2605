@@ -1,3 +1,3 @@
 Hi
 I'm Prime 
-3 rd year E
+3 rd year Electronics 
